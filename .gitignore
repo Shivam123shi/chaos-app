@@ -1,0 +1,16 @@
+.minikube/
+*.crt
+*.key
+minikube-linux-amd64
+metrics.txt
+*.log
+failure_time.log
+.bashrc
+myenv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+*.pem
+*.tfstate
+*.tfstate.backup
